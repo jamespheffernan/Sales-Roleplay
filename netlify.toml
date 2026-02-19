@@ -1,0 +1,20 @@
+[build]
+  base = "."
+  command = "/bin/echo skip build"
+  functions = "netlify/functions"
+  publish = "static"
+
+[functions]
+  included_files = ["templates/**", "static/**", "personas/**"]
+
+[[redirects]]
+  from = "/*"
+  to = "/.netlify/functions/api/:splat"
+  status = 200
+  force = true
+
+[dev]
+  command = "python app.py"
+  port = 5000
+  targetPort = 5000
+  publish = "static"

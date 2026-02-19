@@ -1,0 +1,7 @@
+flask
+flask-cors
+python-dotenv
+openai
+pytest
+psycopg[binary]
+serverless-wsgi
