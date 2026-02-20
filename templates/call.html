@@ -29,25 +29,29 @@
           </div>
           <button class="danger" id="end-call">End Call</button>
         </div>
-        <div class="chat-window" id="chat-window"></div>
-        <div class="chat-input">
-          <textarea
-            id="text-input"
-            class="chat-input-box"
-            placeholder="Type your response... (Shift + Enter for a new line)"
-            rows="6"
-          ></textarea>
-          <button class="primary" id="send-message">Send</button>
-        </div>
-        <div class="suggestion-panel">
-          <div class="suggestion-header">
-            <span>Need help? Get a suggested reply.</span>
-            <button class="secondary" id="suggest-reply">Suggest an Answer</button>
-          </div>
-          <div class="suggestion-body" id="suggestion-body"></div>
-          <div class="suggestion-actions">
-            <button class="primary" id="use-suggestion">Use Suggestion</button>
-          </div>
+        <div class="chat-main">
+          <section class="conversation-panel">
+            <div class="chat-window" id="chat-window"></div>
+            <div class="chat-input">
+              <textarea
+                id="text-input"
+                class="chat-input-box"
+                placeholder="Type your response... (Shift + Enter for a new line)"
+                rows="6"
+              ></textarea>
+              <button class="primary" id="send-message">Send</button>
+            </div>
+          </section>
+          <aside class="suggestion-panel">
+            <div class="suggestion-header">
+              <span>Need help? Get a suggested reply.</span>
+              <button class="secondary" id="suggest-reply">Suggest an Answer</button>
+            </div>
+            <div class="suggestion-body" id="suggestion-body"></div>
+            <div class="suggestion-actions">
+              <button class="primary" id="use-suggestion">Use Suggestion</button>
+            </div>
+          </aside>
         </div>
       </main>
     </div>
