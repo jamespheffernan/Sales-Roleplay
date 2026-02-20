@@ -33,6 +33,7 @@ htmlcov/
 .netlify/
 
 # Node/React
+node_modules/
 dist/
 dist-ssr/
 *.local

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sales Call</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body data-page="call">
+    <div class="app call-layout">
+      <aside class="sidebar">
+        <div class="persona-info">
+          <h2 id="persona-name">Persona</h2>
+          <p id="persona-role">Role</p>
+          <p id="persona-company">Company</p>
+        </div>
+        <div class="timer">
+          <span>Timer</span>
+          <strong id="timer-value">20:00</strong>
+        </div>
+        <div class="voice-status" id="voice-status">🎤 Idle</div>
+        <button class="secondary" id="toggle-voice">Start Voice Input</button>
+      </aside>
+      <main class="chat-area">
+        <div class="chat-header">
+          <div class="chat-title">
+            <h1>KitchenLux Sales Trainer</h1>
+            <span class="llm-badge" id="llm-badge">LLM: initializing</span>
+          </div>
+          <button class="danger" id="end-call">End Call</button>
+        </div>
+        <div class="chat-window" id="chat-window"></div>
+        <div class="chat-input">
+          <textarea
+            id="text-input"
+            class="chat-input-box"
+            placeholder="Type your response... (Shift + Enter for a new line)"
+            rows="6"
+          ></textarea>
+          <button class="primary" id="send-message">Send</button>
+        </div>
+        <div class="suggestion-panel">
+          <div class="suggestion-header">
+            <span>Need help? Get a suggested reply.</span>
+            <button class="secondary" id="suggest-reply">Suggest an Answer</button>
+          </div>
+          <div class="suggestion-body" id="suggestion-body"></div>
+          <div class="suggestion-actions">
+            <button class="primary" id="use-suggestion">Use Suggestion</button>
+          </div>
+        </div>
+      </main>
+    </div>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

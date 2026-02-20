@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KitchenLux Sales Trainer</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body data-page="index">
+    <div class="app">
+      <header class="app-header">
+        <h1>KitchenLux Sales Trainer</h1>
+        <p>Practice realistic sales calls with AI-driven personas.</p>
+      </header>
+      <main class="centered">
+        <section class="filter-card">
+          <h2>Pick a stakeholder type</h2>
+          <p class="muted">Choose Investor, Traveler, or Host/Management Company. Leave everything unchecked to get a mix.</p>
+          <div class="option-actions">
+            <button class="secondary" type="button" id="select-all-stakeholders">Select All</button>
+            <button class="ghost" type="button" id="clear-stakeholders">Clear</button>
+          </div>
+          <div class="option-grid" id="stakeholder-options">
+            <div class="loading">Loading stakeholder types...</div>
+          </div>
+        </section>
+        <button class="primary" id="start-call">Start New Call</button>
+        <a class="secondary" href="/history">View Call History</a>
+      </main>
+    </div>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
