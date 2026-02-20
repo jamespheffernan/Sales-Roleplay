@@ -143,13 +143,16 @@ if (page === "call") {
     if (!input) return;
     input.style.height = "auto";
     const computed = window.getComputedStyle(input);
+    const minHeight = parseInt(computed.minHeight, 10);
     const maxHeight = parseInt(computed.maxHeight, 10);
     const nextHeight = input.scrollHeight;
+    const safeMin = Number.isFinite(minHeight) ? minHeight : 0;
     if (Number.isFinite(maxHeight)) {
-      input.style.height = `${Math.min(nextHeight, maxHeight)}px`;
+      const bounded = Math.max(safeMin, Math.min(nextHeight, maxHeight));
+      input.style.height = `${bounded}px`;
       input.style.overflowY = nextHeight > maxHeight ? "auto" : "hidden";
     } else {
-      input.style.height = `${nextHeight}px`;
+      input.style.height = `${Math.max(safeMin, nextHeight)}px`;
     }
   };
 
